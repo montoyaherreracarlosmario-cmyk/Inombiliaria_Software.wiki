@@ -5,4 +5,4 @@
 * [UserFlow](UserFlow)
 * [Mock-ups](Mock-ups)
 * [Herramientas](Herramientas)
-* [Stakeholders](stakeholders)
+* [Stakeholders](Stakeholders)
