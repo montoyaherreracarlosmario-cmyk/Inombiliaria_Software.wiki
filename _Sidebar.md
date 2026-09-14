@@ -4,5 +4,6 @@
 * [Requerimientos No Funcionales](Requerimientos-No-Funcionales)
 * [UserFlow](UserFlow)
 * [Mock-ups](Mock-ups)
+* [Diagrama](Diagrama)
 * [Herramientas](Herramientas)
 * [Stakeholders](Stakeholders)
