@@ -2,15 +2,15 @@
 
 ## 1.1 Problemática
 
-El proceso de compraventa de inmuebles en Colombia sigue dependiendo, en buena parte, de trámites presenciales y en papel: imprimir el contrato, firmarlo a mano, escanearlo o llevarlo físicamente a una notaría o inmobiliaria, y repetir ese proceso con cada una de las partes involucradas. Esto genera demoras, dificulta el seguimiento del estado real del acuerdo (¿ya firmó el vendedor?, ¿falta el comprador?), y deja evidencia dispersa y fácil de perder o alterar.
+El proceso de compraventa de inmuebles en Colombia sigue dependiendo, en buena parte, de trámites presenciales y en papel: imprimir el contrato, firmarlo a mano, escanearlo o llevarlo físicamente a una notaría o inmobiliaria, y repetir ese proceso con cada una de las partes involucradas. Esto genera demoras, dificulta el seguimiento del estado real del acuerdo ya firmó el vendedor?, falta el comprador?, y deja evidencia dispersa y fácil de perder o alterar.
 
-El contrato en sí nunca necesita imprimirse: se revisa y se firma completo dentro del navegador. Lo único que puede involucrar papel, de forma opcional, es la firma de la propia persona cuando elige subir la foto de una firma que ya tenía hecha de antes; las otras dos modalidades (teclado y trazo a mano en el navegador) no requieren papel en ningún momento.
+El contrato en sí nunca necesita imprimirse: se revisa y se firma completo dentro del navegador. Lo único que puede involucrar papel, de forma opcional, es la firma de la propia persona cuando elige subir la foto de una firma que ya tenía hecha de antes; las otras dos modalidades teclado y trazo a mano en el navegador no requieren papel en ningún momento.
 
-A esto se suma que, cuando interviene una inmobiliaria como intermediaria, el cierre del negocio depende de coordinar la disponibilidad de tres partes (comprador, vendedor y administrativo/dueño de la inmobiliaria) en vez de solo dos, lo que multiplica la fricción del proceso manual.
+A esto se suma que, cuando interviene una inmobiliaria como intermediaria, el cierre del negocio depende de coordinar la disponibilidad de tres partes comprador, vendedor y administrativo/dueño de la inmobiliari en vez de solo dos, lo que multiplica la fricción del proceso manual.
 
 ## 1.2 A quién está dirigido
 
-- Compradores y vendedores de inmuebles (personas naturales) que participan en una negociación dentro de la plataforma.
+- Compradores y vendedores de inmuebles personas naturales que participan en una negociación dentro de la plataforma.
 
 - Inmobiliarias y agentes independientes que actúan como intermediarios y necesitan validar y cerrar formalmente cada negocio.
 
@@ -24,7 +24,7 @@ Se desarrollará un módulo de firmas electrónicas integrado a la plataforma in
 
 - Inicio de sesión mediante cuenta de Google (OAuth), sin necesidad de crear ni recordar una contraseña propia de la plataforma.
 
-- Tres métodos de firma electrónica: escrita en teclado (convertida a cursiva), dibujada a mano (canvas) y subida por foto.
+- Tres métodos de firma electrónica: escrita en teclado (convertida a cursiva), dibujada a mano canvas y subida por foto.
 
 - Flujo de aceptación de condiciones antes de permitir firmar.
 
