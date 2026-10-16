@@ -8,7 +8,8 @@
 
 ## Secuencia
 
-<img width="100%" alt="Secuencia_contrato_inmobiliaria" src="https://github.com/user-attachments/assets/2cee65b9-afc8-4874-9a20-587efb8ce04a" />
+<img width="100%" alt="Secuencia_contrato_inmobiliaria (1)" src="https://github.com/user-attachments/assets/8f9e810d-3b0b-4d48-821e-56e4d623ca85" />
+
 
 
 
