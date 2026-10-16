@@ -6,6 +6,11 @@
 
 <img width="100%" alt="D_E-R_Corregido" src="https://github.com/user-attachments/assets/1c8c3ba6-0027-4d83-b3fe-748ec420cf5f" />
 
+## Secuencia
+
+<img width="100%" alt="Secuencia_contrato_inmobiliaria" src="https://github.com/user-attachments/assets/2cee65b9-afc8-4874-9a20-587efb8ce04a" />
+
+
 
 ## Secuencia - E-R
 
