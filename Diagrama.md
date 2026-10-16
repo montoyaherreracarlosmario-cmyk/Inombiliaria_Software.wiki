@@ -4,7 +4,7 @@
 
 ## E-R
 
-<img width="2083" height="1053" alt="D_E-R_Corregido" src="https://github.com/user-attachments/assets/1c8c3ba6-0027-4d83-b3fe-748ec420cf5f" />
+<img width="100%" alt="D_E-R_Corregido" src="https://github.com/user-attachments/assets/1c8c3ba6-0027-4d83-b3fe-748ec420cf5f" />
 
 
 ## Secuencia - E-R
